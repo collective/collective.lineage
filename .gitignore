@@ -37,8 +37,8 @@ lib64
 parts/
 pyvenv.cfg
 var/
+.venv
 local.cfg
-share/
 
 # mxdev
 /instance/
